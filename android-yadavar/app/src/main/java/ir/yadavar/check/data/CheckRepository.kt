@@ -1,6 +1,7 @@
 package ir.yadavar.check.data
 
 import android.content.Context
+import androidx.glance.appwidget.updateAll
 import ir.yadavar.check.domain.CheckStatus
 import ir.yadavar.check.reminder.ReminderScheduler
 import ir.yadavar.check.widget.UpcomingWidget

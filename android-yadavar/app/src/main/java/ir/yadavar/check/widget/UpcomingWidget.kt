@@ -1,6 +1,7 @@
 package ir.yadavar.check.widget
 
 import android.content.Context
+import android.content.Intent
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -10,6 +11,7 @@ import androidx.glance.action.clickable
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.action.actionStartActivity
+import androidx.glance.appwidget.provideContent
 import androidx.glance.background
 import androidx.glance.layout.Column
 import androidx.glance.layout.Spacer
@@ -37,13 +39,14 @@ class UpcomingWidget : GlanceAppWidget() {
         val fmt = NumberFormat.getNumberInstance(Locale("fa", "IR"))
         val ink = ColorProvider(Color(0xFF111827))
         val muted = ColorProvider(Color(0xFF6B7280))
+        val openApp = actionStartActivity(Intent(context, MainActivity::class.java))
         provideContent {
             Column(
                 modifier = GlanceModifier
                     .fillMaxSize()
                     .background(ColorProvider(Color(0xFFF7F8FA)))
                     .padding(12.dp)
-                    .clickable(actionStartActivity<MainActivity>()),
+                    .clickable(openApp),
             ) {
                 Text("چک‌بان", style = TextStyle(color = ink, fontSize = 14.sp, fontWeight = FontWeight.Bold))
                 Text(

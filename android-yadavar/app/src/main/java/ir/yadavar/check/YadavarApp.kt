@@ -1,6 +1,7 @@
 package ir.yadavar.check
 
 import android.app.Application
+import androidx.glance.appwidget.updateAll
 import ir.yadavar.check.data.AppDatabase
 import ir.yadavar.check.data.SampleData
 import ir.yadavar.check.data.SettingsStore

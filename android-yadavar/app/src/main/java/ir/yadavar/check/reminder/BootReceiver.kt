@@ -3,6 +3,7 @@ package ir.yadavar.check.reminder
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import androidx.glance.appwidget.updateAll
 import ir.yadavar.check.data.AppDatabase
 import ir.yadavar.check.data.SettingsStore
 import ir.yadavar.check.domain.CheckStatus
